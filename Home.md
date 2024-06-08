@@ -18,5 +18,7 @@ Here is my text.
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 | Done by | Syed Farzan |
 
+[syedfarzan0@gmail.com](syedfarzan0@gmail.com)
+
 ***
 Welcome to the technical writing wiki!
