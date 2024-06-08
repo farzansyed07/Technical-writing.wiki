@@ -11,6 +11,12 @@ Here is my text.
 --- | --- | ---
 | col1 text | col1 text | col1 text | 
 
+| **Information type** | **Description** |
+ --- | ---
+| Concept | Use it to provide conceptual information, answering the question "What is this?" |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+| Done by | Syed Farzan |
 
 ***
 Welcome to the technical writing wiki!
