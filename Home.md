@@ -1,10 +1,8 @@
-# Heading 1
-Here is my text.
+# Table of Content
+1. [Topic title](#heading-1)
+2. [Topic sub](#place-to-link)
 
-## Heading 2
-
-### Heading 3
-
+## Heading 1
 > text for a quote 
 
 | col1 | col2| col3 |
@@ -17,6 +15,14 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 | Done by | Syed Farzan |
+
+| **Another table** | **Content** |
+--- | ---
+| Stuff | This is content is for practice only |
+| Vinland | I have no enemies |
+
+
+### Place to link
 
 [syedfarzan0@gmail.com](syedfarzan0@gmail.com)
 
