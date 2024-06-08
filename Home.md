@@ -26,5 +26,12 @@
 
 [syedfarzan0@gmail.com](syedfarzan0@gmail.com)
 
+### Link to YT
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=1G4isv_Fylg">
+         <img src="https://img.youtube.com/vi/1G4isv_Fylg/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 ***
 Welcome to the technical writing wiki!
